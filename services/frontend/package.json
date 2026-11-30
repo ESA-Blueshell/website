@@ -58,7 +58,7 @@
     "@hey-api/openapi-ts": "0.99.0",
     "@iconify-json/noto": "^1.2.8",
     "@originjs/vite-plugin-commonjs": "^1.0.3",
-    "@playwright/test": "1.63.0",
+    "@playwright/test": "1.65.1",
     "@types/luxon": "^3.7.5",
     "@types/node": "^26.4.1",
     "@types/qrcode": "^1.5.5",

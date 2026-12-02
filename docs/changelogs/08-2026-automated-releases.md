@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.29.1](https://github.com/ESA-Blueshell/website/compare/v1.29.0...v1.29.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency com.googlecode.libphonenumber:libphonenumber to v9.0.44 ([#2746](https://github.com/ESA-Blueshell/website/issues/2746)) ([858d6c2](https://github.com/ESA-Blueshell/website/commit/858d6c2e832cdadc5cee143b8a3d60a9b8fca5bf))
+* **deps:** update dependency io.github.classgraph:classgraph to v4.8.200 ([#2747](https://github.com/ESA-Blueshell/website/issues/2747)) ([4e285bd](https://github.com/ESA-Blueshell/website/commit/4e285bdfad1fadd8bb5c15818e979961ac5e5556))
+* **deps:** update dependency io.mockk:mockk to v1.14.12 ([#2748](https://github.com/ESA-Blueshell/website/issues/2748)) ([9720d58](https://github.com/ESA-Blueshell/website/commit/9720d583027d20fd23c06b3de7d8cc10da6d31d2))
+* **deps:** update dependency jacoco to v0.8.16 ([#2749](https://github.com/ESA-Blueshell/website/issues/2749)) ([96e641f](https://github.com/ESA-Blueshell/website/commit/96e641fe9ba357317dccccfa2d4a479edabe11aa))
+* **deps:** update vue monorepo to v3.5.46 ([#2750](https://github.com/ESA-Blueshell/website/issues/2750)) ([91b637e](https://github.com/ESA-Blueshell/website/commit/91b637ef6f92617d54e83671c13f48d40d0aeb87))
+
 ## [1.29.0](https://github.com/ESA-Blueshell/website/compare/v1.28.4...v1.29.0) (2026-11-27)
 
 

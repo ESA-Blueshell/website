@@ -195,8 +195,8 @@ tasks.named<org.springframework.boot.gradle.tasks.bundling.BootJar>("bootJar") {
 // Architecture ADR-015.
 tasks.named<org.springframework.boot.gradle.tasks.bundling.BootBuildImage>("bootBuildImage") {
     builder.set(
-        "paketobuildpacks/builder-noble-java-tiny:0.0.221" +
-            "@sha256:215b5e04992bfe0e50b447dcf51f555343a0ac33bb71dcf3815130a5da0ee1eb",
+        "paketobuildpacks/builder-noble-java-tiny:0.0.227" +
+            "@sha256:0f0f579dc8d5aacdb93694e95eb9bb11f7b8441c0ff6e36137a82d3e104ed909",
     )
     imageName.set(providers.gradleProperty("apiImage").orElse("blueshell-website/api:local"))
     providers.gradleProperty("apiJar").orNull?.let { archiveFile.set(file(it)) }

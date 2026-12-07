@@ -1017,12 +1017,12 @@ __metadata:
   linkType: hard
 
 "@lezer/markdown@npm:^1.0.0, @lezer/markdown@npm:^1.7.2":
-  version: 1.8.1
-  resolution: "@lezer/markdown@npm:1.8.1"
+  version: 1.8.3
+  resolution: "@lezer/markdown@npm:1.8.3"
   dependencies:
     "@lezer/common": "npm:^1.5.0"
     "@lezer/highlight": "npm:^1.0.0"
-  checksum: 10c0/01ca83c4fb84d889e9d7a830dbf4f5ed5692bab51da9cf9ba334d1d801f003858ff461eff6a2ce7ff74fed8c51c69f9b169e50ed485bfcd3d3abbaa4015eb03e
+  checksum: 10c0/6a4ebee190ba17a16bdf435069e9bcbb3b7f4be2229419614f7448f0de98571963e68b55be0d1af0c0b50e3f139682690843ea917055c4c51d07fb4bad83f306
   languageName: node
   linkType: hard
 

@@ -61,7 +61,7 @@ configurations.configureEach {
 // Client versions are bumped by Renovate like any other dependency; the
 // nightly spec sync in each client repository is what decides whether a bump
 // is a patch, a minor or a major.
-val brevoClientVersion = "1.3.2"
+val brevoClientVersion = "1.3.3"
 val discordClientVersion = "1.9.0"
 
 dependencies {

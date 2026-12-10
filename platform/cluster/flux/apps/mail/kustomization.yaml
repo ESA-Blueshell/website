@@ -17,5 +17,5 @@ resources:
 # it. See "Rolling back under automation" in the runbook.
 images:
   - name: ghcr.io/esa-blueshell/stalwart-tools
-    newTag: v1.29.0 # {"$imagepolicy": "flux-system:stalwart-tools:tag"}
-    digest: sha256:9a6f2eda57e24f91d27edb7278854c531fc4a4597a6b638ef4797bfd1d8696a8 # {"$imagepolicy": "flux-system:stalwart-tools:digest"}
+    newTag: v1.29.1 # {"$imagepolicy": "flux-system:stalwart-tools:tag"}
+    digest: sha256:7f33a9181df4528aa999c0332f20c251716e47602f772a3d89c8af121412b541 # {"$imagepolicy": "flux-system:stalwart-tools:digest"}

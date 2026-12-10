@@ -24,5 +24,5 @@ images:
     digest: sha256:abf47e0b66dc4513e43ff9ba583c9a207d6d98e09e43ef1a3f843834bd5ce07d # {"$imagepolicy": "flux-system:frontend:digest"}
   # A placeholder until the first release publishes it; the scan rewrites both lines.
   - name: ghcr.io/esa-blueshell/imaging
-    newTag: v1.29.0 # {"$imagepolicy": "flux-system:imaging:tag"}
-    digest: sha256:dea02988ea9ddcc0692205a0b120ffc2519a1ccd24af113585ef1beb599b612c # {"$imagepolicy": "flux-system:imaging:digest"}
+    newTag: v1.29.1 # {"$imagepolicy": "flux-system:imaging:tag"}
+    digest: sha256:925bfb92cdf10124bfea15b53d8710d4e812523ae9edc077fa9a36390dd69d71 # {"$imagepolicy": "flux-system:imaging:digest"}

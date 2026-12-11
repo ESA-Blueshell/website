@@ -99,7 +99,7 @@ spec:
                   mountPath: /scripts
                   readOnly: true
             - name: stop
-              image: curlimages/curl:8.22.0
+              image: curlimages/curl:8.23.0
               imagePullPolicy: IfNotPresent
               command: [sh, /scripts/stalwart.sh, stop]
               securityContext:

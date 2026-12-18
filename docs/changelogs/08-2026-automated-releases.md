@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.29.2](https://github.com/ESA-Blueshell/website/compare/v1.29.1...v1.29.2) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update dependency io.github.classgraph:classgraph to v4.8.201 ([#2783](https://github.com/ESA-Blueshell/website/issues/2783)) ([fe3c799](https://github.com/ESA-Blueshell/website/commit/fe3c799a96bb43f7a24caed1767c0e57e3a20056))
+
 ## [1.29.1](https://github.com/ESA-Blueshell/website/compare/v1.29.0...v1.29.1) (2026-12-07)
 
 

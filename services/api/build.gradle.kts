@@ -148,7 +148,7 @@ dependencies {
     testImplementation("com.tngtech.archunit:archunit-junit5:1.5.1")
     testImplementation("org.springframework.modulith:spring-modulith-core")
     testImplementation("io.github.classgraph:classgraph:4.8.201")
-    testImplementation("io.mockk:mockk:1.14.12")
+    testImplementation("io.mockk:mockk:1.14.13")
     // H2 in-memory database for OpenAPI spec generation (test-scoped only).
     testImplementation("com.h2database:h2:2.5.252")
 
